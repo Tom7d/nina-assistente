@@ -1,0 +1,66 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "minha assistente",
+      "intents": [
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": ["tchau", "valeu tchau", "é só isso", "pode parar"] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        {
+          "name": "ConversarIntent",
+          "slots": [{ "name": "texto", "type": "TEXTO_LIVRE" }],
+          "samples": ["{texto}"]
+        }
+      ],
+      "types": [
+        {
+          "name": "TEXTO_LIVRE",
+          "values": [
+            { "name": { "value": "saiu a escala vou trabalhar às nove da noite" } },
+            { "name": { "value": "hoje é folga" } },
+            { "name": { "value": "amanhã eu entro às seis da manhã" } },
+            { "name": { "value": "a escala mudou pras dez" } },
+            { "name": { "value": "não vou mais trabalhar hoje" } },
+            { "name": { "value": "trouxe as botas" } },
+            { "name": { "value": "não trouxe" } },
+            { "name": { "value": "foi pesado nota quatro" } },
+            { "name": { "value": "arrumei o quarto" } },
+            { "name": { "value": "o quarto ainda não" } },
+            { "name": { "value": "bora alongar" } },
+            { "name": { "value": "agora não" } },
+            { "name": { "value": "pronto próximo" } },
+            { "name": { "value": "corri dez minutos hoje" } },
+            { "name": { "value": "tô com dor na lombar" } },
+            { "name": { "value": "tô sem energia hoje" } },
+            { "name": { "value": "hoje foi um dia ruim" } },
+            { "name": { "value": "anota que eu preciso devolver o carregador" } },
+            { "name": { "value": "acabou o café" } },
+            { "name": { "value": "o que tem na lista de compras" } },
+            { "name": { "value": "o que eu tenho pra fazer hoje" } },
+            { "name": { "value": "vou jogar um pouco" } },
+            { "name": { "value": "tive uma ideia pra live" } },
+            { "name": { "value": "quero mudar a live pra quarta" } },
+            { "name": { "value": "me lembra daqui a uma hora de tomar banho" } },
+            { "name": { "value": "a conta de internet vence dia dez" } },
+            { "name": { "value": "o aniversário da minha mãe é dia cinco de março" } },
+            { "name": { "value": "modo visita" } },
+            { "name": { "value": "modo silêncio" } },
+            { "name": { "value": "pode voltar ao normal" } },
+            { "name": { "value": "quero desabafar" } },
+            { "name": { "value": "como foi minha semana" } },
+            { "name": { "value": "sim" } },
+            { "name": { "value": "não" } },
+            { "name": { "value": "talvez mais tarde" } },
+            { "name": { "value": "me conta uma piada" } },
+            { "name": { "value": "vai chover hoje" } },
+            { "name": { "value": "quantas vezes eu corri esse mês" } },
+            { "name": { "value": "minha meta é correr doze vezes esse mês" } },
+            { "name": { "value": "tudo bem e você" } }
+          ]
+        }
+      ]
+    }
+  }
+}

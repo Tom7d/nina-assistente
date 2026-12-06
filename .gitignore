@@ -1,0 +1,8 @@
+# Nunca suba arquivos com chaves de verdade
+*.local.gs
+*.local.js
+.env
+.clasp.json
+.clasprc.json
+node_modules/
+.DS_Store
